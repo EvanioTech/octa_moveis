@@ -1,0 +1,13 @@
+
+
+services:
+  postgres:
+    image: postgres:13
+    container_name: back-moveis
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: docker
+      POSTGRES_DB: back-moveis
+    ports:
+      - "5432:5432"
+    
