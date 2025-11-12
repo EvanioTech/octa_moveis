@@ -8,7 +8,7 @@ const prisma = new PrismaClient();
 
 app.use(express.json());
 
-// Rota Raiz
+
 app.get('/', (req: Request, res: Response) => {
   return res.status(200).json({ 
     message: "Servidor da Loja de Móveis está Online!",
